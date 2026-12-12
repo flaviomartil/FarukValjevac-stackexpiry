@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/FarukValjevac/stackexpiry/compare/v1.1.1...v1.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* build with Go 1.27.5 for the standard library fixes ([#286](https://github.com/FarukValjevac/stackexpiry/issues/286)) ([95f6d60](https://github.com/FarukValjevac/stackexpiry/commit/95f6d60cdcbf78b5840f17e3adf3fcef4b12536a)), closes [#285](https://github.com/FarukValjevac/stackexpiry/issues/285)
+* tag the release when release-please drafts it ([#276](https://github.com/FarukValjevac/stackexpiry/issues/276)) ([e635410](https://github.com/FarukValjevac/stackexpiry/commit/e635410be0bcfb1be8063f619c7bc5ad53dc407c)), closes [#275](https://github.com/FarukValjevac/stackexpiry/issues/275)
+
 ## [1.1.1](https://github.com/FarukValjevac/stackexpiry/compare/v1.1.0...v1.1.1) (2026-12-10)
 
 
